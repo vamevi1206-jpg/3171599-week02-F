@@ -1,0 +1,16 @@
+[project]
+name = "travel_planner_api"
+version = "1.0.0"
+description = "API CRUD con FastAPI y Pydantic v2 para planificación de viajes"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.128",
+    "pydantic[email]>=2.10",
+    "uvicorn>=0.40",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.4",
+    "httpx>=0.29",
+]
